@@ -1,0 +1,15 @@
+__pycache__/
+.idea/
+.DS_Store
+lightning_logs/
+*.log
+*.tmp
+*.swp
+data/
+pretrained/
+checkpoints/
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.safetensors

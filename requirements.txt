@@ -1,0 +1,12 @@
+torch
+torchvision
+pytorch-lightning
+transformers
+monai
+pandas
+numpy
+Pillow
+opencv-python
+PyYAML
+einops
+

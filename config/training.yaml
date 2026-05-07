@@ -1,0 +1,37 @@
+TRAIN:
+  train_batch_size: 16
+  valid_batch_size: 8
+  lr: 0.0003
+  gram_weight: 0.1
+  image_size: [224, 224]
+  prompt_max_len: 24
+  min_epochs: 20
+  max_epochs: 100
+  patience: 20
+  num_workers: 4
+  model_save_path: ./checkpoints
+  model_save_filename: tve_net
+
+MODEL:
+  vision_type: ./pretrained/convnext-tiny-224
+  project_dim: 768
+
+DATA:
+  tokenizer_name: ./pretrained/BiomedVLP-CXR-BERT-specialized
+  image_column: Image
+  text_column: Description
+  image_subdir: img
+  mask_subdir: labelcol
+  test_image_subdir: img
+  test_mask_subdir: labelcol
+
+  train_csv_path: ./data/QaTa-Cov19/prompt/train.csv
+  train_root_path: ./data/QaTa-Cov19/Train
+
+  val_csv_path: ./data/QaTa-Cov19/prompt/val.csv
+  val_root_path: ./data/QaTa-Cov19/Val
+
+  test_csv_path: ./data/QaTa-Cov19/prompt/test.csv
+  test_root_path: ./data/QaTa-Cov19/Test
+  ckpt_path: ./checkpoints/tve_net-v1.ckpt
+
